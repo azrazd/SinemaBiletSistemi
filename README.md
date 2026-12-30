@@ -1,5 +1,5 @@
 # Sinema Bileti Fiyatlandırma ve Seans Satış Sistemi
-Manisa Celal Bayar Üniversitesi- **BLI 1117 Programlama Temelleri** (2026-2027 Güz Dönemi) ekip projesi.
+-Manisa Celal Bayar Üniversitesi- **BLI 1117 Programlama Temelleri** (2026-2027 Güz) ekip projesi.
 ## Proje Hakkında
 C# konsol uygulaması olarak geliştirilen bu sistem, sinema bileti satışı ve fiyatlandırma işlemlerini yönetir:
 - **Yaş ve Seans İndirimi:** 12 yaş altı %50, 60 yaş üstü %25, 11:30 öncesi sabah seanslarında ek %20 indirim.
