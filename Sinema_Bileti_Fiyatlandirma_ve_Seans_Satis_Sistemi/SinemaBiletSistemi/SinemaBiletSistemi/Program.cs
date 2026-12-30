@@ -151,7 +151,7 @@ namespace SinemaBiletSistemi
             }
             return fiyat;
         }
-
+        //Bu metot indirimli bilet fiyatını hesaplar.
         static void BiletleriListele()
         {
             Console.WriteLine("\n--- Satılan Tüm Biletler ---");
