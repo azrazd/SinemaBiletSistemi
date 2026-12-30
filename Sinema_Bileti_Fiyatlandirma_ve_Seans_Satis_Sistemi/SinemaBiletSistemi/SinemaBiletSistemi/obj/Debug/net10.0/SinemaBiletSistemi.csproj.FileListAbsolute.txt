@@ -1,0 +1,15 @@
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\bin\Debug\net10.0\SinemaBiletSistemi.exe
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\bin\Debug\net10.0\SinemaBiletSistemi.deps.json
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\bin\Debug\net10.0\SinemaBiletSistemi.runtimeconfig.json
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\bin\Debug\net10.0\SinemaBiletSistemi.dll
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\bin\Debug\net10.0\SinemaBiletSistemi.pdb
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.AssemblyInfoInputs.cache
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.AssemblyInfo.cs
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.csproj.CoreCompileInputs.cache
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.dll
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\refint\SinemaBiletSistemi.dll
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.pdb
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBiletSistemi.genruntimeconfig.cache
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\ref\SinemaBiletSistemi.dll
+C:\Users\casper\OneDrive\Desktop\Programlama_Temelleri_Proje\SinemaBiletSistemi\SinemaBiletSistemi\obj\Debug\net10.0\SinemaBi.0C09A08F.Up2Date
